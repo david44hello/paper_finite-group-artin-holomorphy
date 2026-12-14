@@ -1,0 +1,16 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+public import ArtinHolomorphy.Core.Basic
+public import ArtinHolomorphy.Theorems.T01_GroupClassesAndSections
+public import ArtinHolomorphy.Theorems.T02_StabilizerComparisonAndTowerLimit
+public import ArtinHolomorphy.Theorems.T03_StrongTransferAssembly
+public import ArtinHolomorphy.Theorems.T04_IcosahedralLiftsAndJointClasses
+public import ArtinHolomorphy.Theorems.T05_PrimitiveFactorsAndSymplecticPlanes
+public import ArtinHolomorphy.Theorems.T06_PrimitiveBlocksAndSectionalRanks
+public import ArtinHolomorphy.Theorems.T07_RealAxisComparisonAndParseval
+public import ArtinHolomorphy.Theorems.T08_IcosahedralDensitiesAndOuterActions
+public import ArtinHolomorphy.Theorems.T09_CubicFibreMomentsAndHaarIntegrals
+public import ArtinHolomorphy.Theorems.T10_RankThreeDeterminantAndPSL27
+public import ArtinHolomorphy.Theorems.T11_NoncyclicObstructionF26T
+public import ArtinHolomorphy.Theorems.T12_CyclicStabilizersAndTateEpsilon
