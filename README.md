@@ -2,6 +2,8 @@
 
 **Author:** Dave Goel (ORCID: 0009-0008-7568-1943)  
 **Version:** `v1.03` (December 14, 2026)  
+**Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.25184837  
+**Hexagon:** https://hexagonmath.org/2612.02011  
 **MSC 2020:** Primary 11F70, 11R42; Secondary 11F66, 11F80, 20C15, 20D10
 
 ## Abstract
