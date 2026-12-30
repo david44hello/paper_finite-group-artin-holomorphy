@@ -54,17 +54,25 @@
 \newcommand{\N}{\mathrm{N}}
 
 \title[Finite Group Rules, Solvable Base Change, and Artin's Conjecture]{Finite Group Rules Break the Base-Change Barrier in Artin's (1923) Conjecture}
-\author[Dave Goel]{Dave Goel\\[6pt]\normalfont\footnotesize\NoCaseChange{First version: December 14, 2026. This version: December 14, 2026.}}
+\author[Dave Goel]{Dave Goel\\[6pt]\normalfont\footnotesize\NoCaseChange{\href{https://doi.org/10.5281/zenodo.25184838}{December 14, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/DYBRE.FICML}{mathpreprints.org/DYBRE.FICML}}}
 \subjclass[2020]{Primary 11F70, 11R42; Secondary 11F66, 11F80, 20C15, 20D10}
 \keywords{Artin's conjecture, solvable base change, icosahedral Galois representations, Rankin--Selberg L-functions, converse theorems, automorphic descent}
 
 \begin{document}
 
 \begin{abstract}
-Let $L/F$ be a finite solvable Galois extension of number fields. We establish group-theoretic criteria for strong isobaric base change of cuspidal representations in ranks two and three between arbitrary nested intermediate fields, prescribing every local parameter with unrestricted infinity types: for $\{2,3\}$-groups, Fitting-quotient exponent dividing $6$ suffices in rank two and dividing $12$ suffices for essentially self-dual rank three. The proof compares Sylow descents and detects a hidden determinant via Rankin--Selberg poles. We apply this to ordinary icosahedral Artin $L$-functions over fields with complex places: given initial, resp.\ upstairs, binary matches, we prove entireness for all four nontrivial irreducibles in class $\mathcal{O}$ and density-one nonsplit-prime simultaneous agreement in odd $q$-group descent ($q \ge 7$). We also prove local solvable Artin holomorphy criteria in degrees dividing $6$ and $12$ without real-zero hypotheses, and show that failure of ternary base change for $\mathbb{F}_2^6 \rtimes T$ forces every zero of a family of completed standard $L$-functions to have multiplicity divisible by three.
+Let $L/F$ be a finite solvable Galois extension of number fields. We establish group-theoretic criteria for strong isobaric base change of cuspidal representations in ranks two and three between arbitrary nested intermediate fields, prescribing every local parameter with unrestricted infinity types: for $\{2,3\}$-groups, Fitting-quotient exponent dividing $6$ suffices in rank two and dividing $12$ suffices for essentially self-dual rank three. The proof compares Sylow descents and detects a hidden determinant via Rankin--Selberg poles. We apply this to ordinary icosahedral Artin $L$-functions over fields with complex places: given initial, resp.\ upstairs, binary matches, we prove entireness for all four nontrivial irreducibles in class $\mathcal{O}$ and density-one nonsplit-prime simultaneous agreement in odd $q$-group descent ($q \ge 7$). We also prove local solvable Artin holomorphy criteria in degrees dividing $6$ and $12$ without real-zero hypotheses, and show that failure of ternary base change for $\mathbb{F}_2^6 \rtimes T$ forces every zero of a family of completed standard $L$-functions to have multiplicity divisible by three.\footnotemark[2]
 \end{abstract}
 
 \maketitle
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://mathpreprints.org/DYBRE.FICML}{mathpreprints.org/DYBRE.FICML} and \href{https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/main/timestamps}{timestamp proofs}):
+\begin{list}{\textbullet}{\setlength{\leftmargin}{1.05em}\setlength{\labelwidth}{0.6em}\setlength{\labelsep}{0.45em}\setlength{\topsep}{0.5pt}\setlength{\itemsep}{0.2pt}\setlength{\parsep}{0pt}\setlength{\partopsep}{0pt}}
+\item \textbf{2026-12-14, 09:40 UTC} --- v1: \href{https://doi.org/10.5281/zenodo.25184838}{doi:10.5281/zenodo.25184838} (latest \href{https://doi.org/10.5281/zenodo.25184837}{25184837}) \textperiodcentered{} \href{https://hexagonmath.org/2612.02011v1}{hexagon:2612.02011v1} \textperiodcentered{} \href{https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/v1.03}{GitHub v1.03}
+\item \textbf{2026-12-17, 22:10 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25349493}{doi:10.5281/zenodo.25349493} \textperiodcentered{} \href{https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/v2.01}{GitHub v2.01}
+\item \textbf{2026-12-30, 22:20 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25811458}{doi:10.5281/zenodo.25811458} \textperiodcentered{} \href{https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/v3}{GitHub v3}
+\end{list}}
+\footnotetext[2]{\raggedright\scriptsize \mathchardef\UrlBigBreakPenalty=10000 \renewcommand{\UrlFont}{\ttfamily\scriptsize}Lean source link (when available): \url{https://github.com/david44hello/paper_finite-group-artin-holomorphy/tree/main/lean}}
+\setcounter{footnote}{2}
 
 \section{Introduction}\label{sec:1}
 
@@ -73,7 +81,7 @@ Artin's (1923) conjecture~\cite{Ar} predicts that the $L$-function of every nont
 
 \begin{figure}[!p]
 \centering
-\includegraphics[width=\textwidth]{figures/fig1_artin_landscape_102_1B.pdf}
+\includegraphics[width=\textwidth]{figures/fig1_artin_landscape.pdf}
 \caption{\textbf{Solvable base change, icosahedral Artin holomorphy over complex-place fields, and local solvable criteria across six frontiers.}
 \textbf{(a)}~Previously known cases: established cyclic, cubic, and $A_4$-quartic transfers, totally real odd icosahedral modularity, and low-degree solvable fragments (pale green) left six central regimes open (gray).
 \textbf{(b)}~Results proved in this paper across the same six regimes (preserving all prior results intact in pale green while highlighting newly proved theorems in dark green): strong non-regular base change for $S_4$ and degree $\le 4$ towers and classes $\mathcal{B}, \mathcal{C}, \mathcal{O}$ (Theorem~A); complex-place icosahedral Artin holomorphy for all four nontrivial irreducibles in $\mathcal{O}$ without real-zero hypotheses and in $\mathcal{I}, \mathcal{J}$ under $\mathrm{RZ}(KL)$ (Theorem~B); unconditional solvable Artin holomorphy in degrees dividing $6$ and $12$ (Theorem~C); higher solvable degree and sectional-rank bounds (Theorems~\ref{thm:5.1} and~\ref{thm:6.2}, \S\ref{subsec:7.5}); unconditional odd $q$-group descent densities reaching $1$ for all $q \ge 7$ (Theorem~B(3)); and the sharp noncyclic degree-$64$ triple-zero obstruction for $\mathbb{F}_2^6 \rtimes T$ (Theorem~D, red).}
@@ -758,6 +766,8 @@ For primitive prime degree $p\ge5$ the proof in \S2.6 gives a projective normal 
 
 For squarefree degree split a minimal normal matrix factor as in \S6.3. Its degree is a prime and is coprime to the remaining degree, so one gets genuine factors and may recurse. Every subproduct is primitive. For three use the $\mathrm{RZ}$ alternative of \S6.1 and Proposition 7.2. For six use \cite{KS}. Pair five with the remaining two, three or six by Rankin--Selberg and return by ordinary induction. In particular the argument in degree thirty needs no rank-thirty transfer.
 
+\noindent\emph{Added note.} Subsequent to our December~14, 2026 first version, Baiying Liu~\cite{Liu26} (December~16, 2026) independently obtained the solvable degree-five Artin holomorphy result (his Theorem~19.1) and compared the two proofs and their descent criteria (his Section~38).
+
 \section{Larger icosahedral classes and quantitative agreement}\label{sec:8}
 
 
@@ -923,7 +933,7 @@ This holds separately for the quintic and sextic fields on the stated hypotheses
 
 \begin{figure}[!tbp]
 \centering
-\includegraphics[width=\textwidth]{figures/fig2_density_and_moments_102_1B.pdf}
+\includegraphics[width=\textwidth]{figures/fig2_density_and_moments.pdf}
 \caption{\textbf{Nonsplit/inert descent agreement densities (without real-zero hypotheses) and the cubic-fibre moment barrier.}
 \textbf{(a)}~Lower relative Dirichlet densities among nonsplit or inert primes proved without any real-zero hypothesis across icosahedral $A_5$ descent (Theorem~B(3), green), $\mathrm{PSL}_2(7)$ rank-$3$ descent (\S\ref{subsec:9.5}, navy hatched, assuming an $M$-match and unitary isobaric weak adjoint), general $\mathrm{GL}_2$ cubic descent (Proposition~\ref{prop:9.1} and \S\ref{subsec:9.2}, teal dotted; the two-Haar entry $0.217 < \sqrt{3}/\pi - 1/3$ is the abstract coupling optimum and the one-Haar entry assumes temperedness and one $\mathrm{SU}_2$ Haar law), and tempered $\mathrm{GL}_3$ quadratic descent (\S\ref{subsec:9.4}, amber cross-hatched, assuming cuspidal weak adjoints).
 \textbf{(b)}~The quartic moment polynomial $P(x) = -x(x-5)^2{(x+4)}$ (\S\ref{subsec:9.1}): along every distinct cubic-fibre mismatch, $P(x) + P(y) = s(s-1)^2(s-10) \le 0$ on $s = x + y \in [0, 4]$ (crimson dashed), whereas the exact agreement diagonal $2P(x)$ peaks at $+216$ at $x = -1$ (green solid), forcing $\langle P(x) + P(y)\rangle = 36D + O(1)$ and hence lower inert agreement density at least $36/216 = 1/6$.}
@@ -1080,7 +1090,7 @@ For the example with closure $\mathbb F_3^2\rtimes C_4$ over $F$, take $E$ the p
 
 \begin{figure}[!tbp]
 \centering
-\includegraphics[width=\textwidth]{figures/fig3_group_classes_and_obstruction_102_1B.pdf}
+\includegraphics[width=\textwidth]{figures/fig3_group_classes_and_obstruction.pdf}
 \caption{\textbf{Forbidden affine sections and the noncyclic degree-64 triple-zero obstruction.}
 \textbf{(a)}~Exact affine section-exclusion criteria (\S\ref{subsec:2.1}) distinguishing the five hereditary solvable classes $\mathcal{C} \subset \mathcal{B} \subset \mathcal{O}$ and $\mathcal{J} \subset \mathcal{I}$ across forbidden sections $(p, d)$ and $\mathbb{F}_2^6 \rtimes T$ (red hatched: excluded; pale green: permitted).
 \textbf{(b)}~Zero-multiplicity quantization in the sole noncyclic affine degree-$64$ obstruction $G = \mathbb{F}_2^6 \rtimes T$ (Theorem~D, \S\ref{sec:10}): failure of strong ternary base change forbids every non-multiple of $3$ (red hatched), forcing all zeros of $\Lambda_{D_1}(s, \pi_{D_1} \otimes \chi_{D_1})$ onto multiples of $3$ (green) alongside a linear-in-$T$ count of triple zeros over the cubic subfield $K_0$.}
@@ -1262,7 +1272,7 @@ The results of this paper delineate both the reach and the sharp analytic bounda
 On the boundary side, the noncyclic affine degree-$64$ group $\mathbb{F}_2^6 \rtimes T$ (Theorem~D, Figure~\ref{fig:classes-obstruction}) and the cyclic degree-$9$ and degree-$64$ actions $\mathbb{F}_3^2 \rtimes C_4$ and $\mathbb{F}_2^6 \rtimes C_9$ (Theorem~\ref{thm:11.1}) isolate the exact remaining obstructions: any failure of strong transfer forces rigid zero-multiplicity phenomena---divisibility by three of every zero order over $D_1$ together with a linear-in-$T$ supply of triple zeros over the cubic subfield $K_0$, or shared multiple zeros across twisted completed $L$-functions. Ruling out these multiple-zero configurations, or obtaining unconditional ternary adjoint lifts beyond the discrete-series regime of \cite[Theorems~1.2 and 1.3]{Ga}, remains an inviting direction for future work.
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author assumes full responsibility for the correctness of this manuscript.
 
 {\footnotesize
 \begin{thebibliography}{99}
@@ -1339,6 +1349,9 @@ H. H. Kim and F. Shahidi, \href{https://arxiv.org/pdf/math/0409607#page=2}{\emph
 
 \bibitem[La]{La}
 E. M. Lapid, \href{https://doi.org/10.4171/DM/45}{\emph{A note on the global Langlands conjecture}}, Documenta Mathematica 3 (1998), 285--296.
+
+\bibitem[Liu]{Liu26}
+B. Liu, \href{https://hexagonmath.org/2612.02665v1}{\emph{Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis, with applications}}, Hexagon Math 2612.02665v1 (December~16, 2026).
 
 \bibitem[LT]{LT}
 R. P. Langlands, \href{https://publications.ias.edu/node/64}{\emph{Base Change for $\mathrm{GL}(2)$}}, Annals of Mathematics Studies 96, Princeton University Press, Princeton, 1980.
