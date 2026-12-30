@@ -1,0 +1,44 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import ArtinHolomorphy
+import RegistrySolution
+
+#check @ArtinHolomorphyTarget.artin_holomorphy_core_engines
+#print axioms ArtinHolomorphyTarget.artin_holomorphy_core_engines
+
+#check @ArtinHolomorphy.t01_group_classes_and_affine_section_exclusions
+#print axioms ArtinHolomorphy.t01_group_classes_and_affine_section_exclusions
+
+#check @ArtinHolomorphy.t02_stabilizer_comparison_and_auxiliary_tower_limit
+#print axioms ArtinHolomorphy.t02_stabilizer_comparison_and_auxiliary_tower_limit
+
+#check @ArtinHolomorphy.t03_strong_transfer_algebra_and_theorem_a_assembly
+#print axioms ArtinHolomorphy.t03_strong_transfer_algebra_and_theorem_a_assembly
+
+#check @ArtinHolomorphy.t04_icosahedral_lifts_cube_alignment_and_joint_classes
+#print axioms ArtinHolomorphy.t04_icosahedral_lifts_cube_alignment_and_joint_classes
+
+#check @ArtinHolomorphy.t05_primitive_symplectic_planes_and_theorem_5_1
+#print axioms ArtinHolomorphy.t05_primitive_symplectic_planes_and_theorem_5_1
+
+#check @ArtinHolomorphy.t06_primitive_blocks_alternating_test_and_sectional_ranks
+#print axioms ArtinHolomorphy.t06_primitive_blocks_alternating_test_and_sectional_ranks
+
+#check @ArtinHolomorphy.t07_real_axis_mean_square_parseval_and_order_twelve
+#print axioms ArtinHolomorphy.t07_real_axis_mean_square_parseval_and_order_twelve
+
+#check @ArtinHolomorphy.t08_icosahedral_q_group_densities_outer_s5_and_cubic_cost
+#print axioms ArtinHolomorphy.t08_icosahedral_q_group_densities_outer_s5_and_cubic_cost
+
+#check @ArtinHolomorphy.t09_cubic_fibre_quartic_barrier_and_haar_integrals
+#print axioms ArtinHolomorphy.t09_cubic_fibre_quartic_barrier_and_haar_integrals
+
+#check @ArtinHolomorphy.t10_rank_three_determinant_densities_and_psl2_7
+#print axioms ArtinHolomorphy.t10_rank_three_determinant_densities_and_psl2_7
+
+#check @ArtinHolomorphy.t11_noncyclic_f26_t_obstruction_and_triple_zeros
+#print axioms ArtinHolomorphy.t11_noncyclic_f26_t_obstruction_and_triple_zeros
+
+#check @ArtinHolomorphy.t12_cyclic_stabilizers_tate_epsilon_and_shared_zeros
+#print axioms ArtinHolomorphy.t12_cyclic_stabilizers_tate_epsilon_and_shared_zeros

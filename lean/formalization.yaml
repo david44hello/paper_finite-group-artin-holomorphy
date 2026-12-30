@@ -1,0 +1,192 @@
+version: v0.4
+project:
+  name: Solvable group-class section exclusions, symplectic module obstructions, real-axis Parseval rigidity, cubic-fibre quartic moment barriers, mod-3 Fourier divisor quantization, and Tate Gauss-sum multiplicativity for Artin holomorphy
+  description: >-
+    The compared statement uses only Mathlib definitions, zero custom
+    definitions, zero custom interface structures, and zero custom axioms, and
+    its proof uses zero custom axioms and imports only Mathlib together with
+    the unconditional ArtinHolomorphy proof modules (T01 through T12, backed by
+    Core.Basic). Lean proves six unconditional pure-Mathlib mathematical
+    pillars of Sections 1-11 of Finite Group Rules Break the Base-Change
+    Barrier in Artin's (1923) Conjecture: (1) Fitting's theorem and
+    self-centralization for finite solvable groups, exact class inclusions
+    C <= B <= O <= I and B <= J <= I, affine section exclusions for B, I, J, O,
+    the converse prime-power Fitting-quotient exponent theorem, all three
+    Eq. (3.1) global character-correction mechanisms, the Eq. (3.2)
+    opposite-determinant binary trace identity, and the Eq. (3.4) Fourier
+    orbit-induction fixed-point identity; (2) symplectic Fitting
+    abelian/elementary structure, absence of faithful simple characteristic-3
+    symplectic modules for small {2,3}-groups with elementary abelian Sylow 2,
+    plane-rank bound 2r + 1 <= |P|, abelian modular alternating-form exclusion
+    under odd multiplicative orders, and Lemma 6.1 Gaussian-unit and parity
+    trace identification (d = 2, 4); (3) Eq. (7.2) mean-square trigonometric
+    integral bound, Proposition 7.2 Parseval root-multiplicity rigidity,
+    Proposition 7.3 Eisenstein d = 6 unit-distance rigidity, and Eq. (7.5)
+    mixed order-12 dichotomy and counterexample; (4) Eq. (4.2) icosahedral
+    joint-class positivity and zero locus, optimal-transport q-group coupling
+    bound over A_5 classes, and Section 8.6 order-floor bound;
+    (5) Proposition 9.1 cubic-fibre quartic moment barrier 1/6, exact two-Haar
+    and one-Haar integrals (> 0.188), Eq. (9.2) rank-3 Newton/exterior-square
+    identity and cubic barrier g(t, d) <= 27/16, and PSL_2(7) test polynomial
+    positivity; and (6) Eq. (10.1) mod-3 Fourier divisor quantization and
+    canonical one-line normalization, Eq. (10.4) pole-forces-double-zero,
+    free-orbit actions for F_3^2 semidirect C_4 and F_2^6 semidirect C_9,
+    C_4 endomorphism multiplicity gap, conductor a >= 2 Tate Gauss-sum
+    tame-twist multiplicativity, and Theorem 11.1 Eq. (11.1) shared-multiple-zero
+    inequality. External automorphic and analytic number theory inputs remain
+    outside the comparison.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.NT, math.GR]
+  msc2020: [11F70, 11R42, 11F66, 11F80, 20C15, 20D10]
+sources:
+- title: "Finite Group Rules Break the Base-Change Barrier in Artin's (1923) Conjecture"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25184837
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25184837
+  relationship: formalizes
+  note: >-
+    Public v1.03 preprint (main commit 38d2cb2cd63c15c8330940b2f2d70400916633a7),
+    Sections 1.2, 2.1-2.2, 3.1-3.2, 4.3, 5.1-5.3, 6.1, 6.4, 7.1-7.4, 8.2, 8.6,
+    9.1-9.5, 10.1-10.3, and 11.1-11.3: Theorems A-D, 5.1, 6.2, 11.1; Lemmas
+    6.1, 7.1; Propositions 7.2, 7.3, 9.1; Eqs. (3.1), (3.2), (3.4), (4.2),
+    (7.2), (7.5), (9.2), (10.1), (10.4), (11.1).
+- title: "Solvable base change"
+  authors: [Laurent Clozel, Conjeeveram S. Rajan]
+  id: 10.1515/crelle-2020-0023
+  type: paper
+  location: https://doi.org/10.1515/crelle-2020-0023
+  relationship: background
+  note: Prior solvable base change in normal towers over totally real and CM fields.
+- title: "Functoriality for the exterior square of GL₄ and the symmetric fourth of GL₂"
+  authors: [Henry Kim]
+  id: 10.1090/S0894-0347-02-00410-1
+  type: paper
+  location: https://doi.org/10.1090/S0894-0347-02-00410-1
+  relationship: background
+  note: Symmetric fourth lift for GL_2 used in icosahedral Artin L-function criteria.
+- title: "Une preuve simple des conjectures de Langlands pour GL(n) sur un corps p-adique"
+  authors: [Guy Henniart]
+  id: 10.1007/s002220050012
+  type: paper
+  location: https://doi.org/10.1007/s002220050012
+  relationship: background
+  note: Local Langlands correspondence for GL_n over p-adic fields.
+- title: "A note on the global Langlands conjecture."
+  authors: [Erez M. Lapid]
+  id: 10.4171/DM/45
+  type: paper
+  location: https://doi.org/10.4171/DM/45
+  relationship: background
+  note: Strong multiplicity one and base-change descent context for Artin representations.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+  kernel_replay_script: scripts/kernel_replay.sh
+summary:
+  title: Solvable group-class section exclusions, symplectic module obstructions, real-axis Parseval rigidity, cubic-fibre quartic moment barriers, mod-3 Fourier divisor quantization, and Tate Gauss-sum multiplicativity
+  abstract: >-
+    Lean proves six unconditional pure-Mathlib mathematical pillars of Sections
+    1-11 of Finite Group Rules Break the Base-Change Barrier in Artin's (1923)
+    Conjecture: solvable Fitting theory, five hereditary classes, affine
+    section exclusions, and Eq. (3.1)/(3.2)/(3.4) character-correction
+    mechanisms; symplectic module obstructions and Lemma 6.1 trace rigidity;
+    real-axis mean-square bounds, Parseval rigidity, Eisenstein d = 6 rigidity,
+    and mixed order-12 dichotomy; icosahedral joint-class positivity and
+    optimal-transport coupling bounds; cubic-fibre quartic moment barrier 1/6,
+    exact Haar integrals (> 0.188), rank-3 cubic barrier 27/16, and PSL_2(7)
+    positivity; and noncyclic F_3^2 mod-3 Fourier divisor quantization, cyclic
+    affine stabilizers, and conductor a >= 2 Tate Gauss-sum tame-twist
+    multiplicativity, using zero custom definitions and zero custom axioms.
+status:
+  completeness: partial
+  scope: >-
+    ArtinHolomorphyTarget.artin_holomorphy_core_engines alone is compared. Zero
+    custom definitions, zero custom interface structures, and zero custom
+    axioms are used. RegistryChallenge imports only Mathlib and contains one
+    intentional comparison placeholder. RegistrySolution imports Mathlib
+    together with the unconditional modules ArtinHolomorphy.Theorems.T01
+    through T12 (backed by ArtinHolomorphy.Core.Basic), with zero open proofs
+    and zero custom axioms.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction Google Gemini authored, proved, and packaged
+      the standalone ArtinHolomorphyTarget formalization and its unconditional
+      ArtinHolomorphy proof modules. Separate Google Gemini sessions
+      independently reviewed the statement, scope, and package and verified the
+      proofs. No human review is claimed.
+fidelity:
+  divergences: >-
+    The formalization establishes the six unconditional pure-Mathlib
+    mathematical pillars of Sections 1-11 (Theorems A-D, 5.1, 6.2, 11.1; Lemmas
+    6.1, 7.1; Propositions 7.2, 7.3, 9.1; Eqs. (3.1), (3.2), (3.4), (4.2),
+    (7.2), (7.5), (9.2), (10.1), (10.4), (11.1)) verbatim with zero custom
+    definitions. External automorphic and analytic number theory inputs
+    (Arthur-Clozel cyclic transfer, Jacquet-Piatetski-Shapiro-Shalika nonnormal
+    cubic and Wang A_4 quartic transfers, Rankin-Selberg converse theorems, and
+    global L-function continuation) remain outside the comparison.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Google Gemini
+  notes: >-
+    Independent sessions checked all six pillars of
+    ArtinHolomorphyTarget.artin_holomorphy_core_engines and verified exact
+    scope and printed numbering against public v1.03.
+alignment:
+  namespace: ArtinHolomorphyTarget
+  statements:
+  - source: >-
+      (1) Solvable Fitting theory, exact inclusions C <= B <= O <= I and
+      B <= J <= I, affine section exclusions for B, I, J, O, converse
+      prime-power Fitting-quotient exponent theorem, and Eqs. (3.1), (3.2),
+      (3.4) character-correction, binary trace, and Fourier orbit-induction
+      identities (Sections 1.2, 2.1-2.2, 3.1-3.2). (2) Symplectic Fitting
+      abelian/elementary structure, absence of faithful simple char-3
+      symplectic modules for small {2,3}-groups with elementary abelian Sylow 2,
+      plane-rank bound 2r + 1 <= |P|, abelian modular alternating-form exclusion
+      under odd ord_q(p), and Lemma 6.1 d = 2, 4 trace identification (Theorem
+      5.1, Lemma 6.1, Sections 5.1-5.3, 6.4). (3) Eq. (7.2) mean-square
+      trigonometric bound, Proposition 7.2 Parseval rigidity, Proposition 7.3
+      Eisenstein d = 6 rigidity, and Eq. (7.5) mixed order-12 dichotomy and
+      counterexample (Lemma 7.1, Propositions 7.2-7.3, Section 7.4). (4) Eq.
+      (4.2) icosahedral joint-class positivity and zero locus, optimal-transport
+      q-group coupling bound, and Section 8.6 order-floor bound (Theorem B(1),
+      (3), Sections 4.3, 8.2, 8.6). (5) Proposition 9.1 cubic-fibre quartic
+      moment barrier 1/6, exact two-Haar and one-Haar integrals (> 0.188),
+      Eq. (9.2) rank-3 Newton/exterior-square identity and cubic barrier
+      g(t, d) <= 27/16, and PSL_2(7) test polynomial positivity (Proposition
+      9.1, Sections 9.2-9.5). (6) Eq. (10.1) mod-3 Fourier divisor quantization
+      and canonical normalization, Eq. (10.4) pole-forces-double-zero,
+      free-orbit actions for F_3^2 semidirect C_4 and F_2^6 semidirect C_9,
+      C_4 endomorphism multiplicity gap, conductor a >= 2 Tate Gauss-sum
+      tame-twist multiplicativity, and Theorem 11.1 Eq. (11.1) shared-multiple-
+      zero inequality (Theorems D, 11.1, Sections 10.1-10.3, 11.1-11.3).
+    lean: ArtinHolomorphyTarget.artin_holomorphy_core_engines
+    module: RegistryChallenge
+    status: proved
